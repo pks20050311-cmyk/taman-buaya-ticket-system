@@ -1,0 +1,69 @@
+========================================
+   TAMAN BUAYA MELAKA TICKET SYSTEM   
+========================================
+1. Purchase Ticket
+2. View Event Schedule
+3. General Information
+4. Show Ticket Price
+5. Rate System
+6. Exit
+========================================
+
+Enter your choice (1-6): 
+--- TICKET COUNTER ---
+Enter Visitor Name: Enter Age: Nationality (1 = Local / 2 = International): Are you a student? (Y/N): Are you a person with disabilities (PWD) (Y/N): 
+----------------------------------------
+             TICKET RECEIPT             
+----------------------------------------
+Visitor:     Ali Ahmad
+Category:    Young Adult (21 y/o)
+Nationality: Local (MyKad)
+Status:      Student 
+Base Price:  RM 25.00
+Discount:   -RM 5.00
+----------------------------------------
+TOTAL:       RM 20.00
+----------------------------------------
+
+Press Enter to return to main menu...
+
+
+
+
+========================================
+   TAMAN BUAYA MELAKA TICKET SYSTEM   
+========================================
+1. Purchase Ticket
+2. View Event Schedule
+3. General Information
+4. Show Ticket Price
+5. Rate System
+6. Exit
+========================================
+
+Enter your choice (1-6): 
+--- DAILY SHOWTIME SCHEDULE ---
+1. 11:30 AM - Stop A While With MR.CHRIS
+2. 12:30 PM - Crocodile Feeding Demonstration
+3. 02:30 PM - Let's Meet The King & The Wives
+4. 04:00 PM - Harris In Action
+5. 05:30 PM - Photo Session with Reptiles
+
+Press Enter to return to main menu...
+
+
+
+
+========================================
+   TAMAN BUAYA MELAKA TICKET SYSTEM   
+========================================
+1. Purchase Ticket
+2. View Event Schedule
+3. General Information
+4. Show Ticket Price
+5. Rate System
+6. Exit
+========================================
+
+Enter your choice (1-6): 
+Exiting System. Thank you for visiting Taman Buaya!
